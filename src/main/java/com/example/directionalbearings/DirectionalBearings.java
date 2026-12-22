@@ -1,4 +1,3 @@
-
 package com.example.directionalbearings;
 
 import net.minecraft.core.registries.Registries;
@@ -57,3 +56,4 @@ public final class DirectionalBearings {
         CREATIVE_TABS.register(modBus);
     }
 }
+
