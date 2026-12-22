@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "directionalbearings:block/directional_bearing" }
+  }
+}
